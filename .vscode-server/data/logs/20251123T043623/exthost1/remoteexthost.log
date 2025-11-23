@@ -1,0 +1,19 @@
+2025-11-23 04:36:25.823 [info] Extension host with pid 71851 started
+2025-11-23 04:36:26.136 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2025-11-23 04:36:26.242 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2025-11-23 04:36:26.243 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2025-11-23 04:36:26.485 [info] Eager extensions activated
+2025-11-23 04:36:26.485 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2025-11-23 04:36:26.486 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2025-11-23 04:36:29.705 [info] ExtensionService#_doActivateExtension GitHub.copilot-chat, startup: false, activationEvent: 'onStartupFinished'
+2025-11-23 04:36:30.796 [info] ExtensionService#_doActivateExtension GitHub.copilot, startup: false, activationEvent: 'onStartupFinished'
+2025-11-23 04:36:33.721 [error] Error: chatParticipant must be declared in package.json: claude-code
+    at XKt.$registerAgent (vscode-file://vscode-app/Applications/Visual%20Studio%20Code.app/Contents/Resources/app/out/vs/workbench/workbench.desktop.main.js:511:6057)
+2025-11-23 04:36:34.653 [error] Error: GitHubLoginFailed
+    at MG._authShowWarnings (/home/opc/.vscode-server/extensions/github.copilot-chat-0.33.2/dist/extension.js:4043:32474)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at MG.getCopilotToken (/home/opc/.vscode-server/extensions/github.copilot-chat-0.33.2/dist/extension.js:4043:30347)
+    at NV.getCopilotToken (/home/opc/.vscode-server/extensions/github.copilot-chat-0.33.2/dist/extension.js:963:26597)
+    at B_._fetchModels (/home/opc/.vscode-server/extensions/github.copilot-chat-0.33.2/dist/extension.js:5715:4808)
+    at B_.getAllChatModels (/home/opc/.vscode-server/extensions/github.copilot-chat-0.33.2/dist/extension.js:5715:2686)
+    at xN.getAllChatEndpoints (/home/opc/.vscode-server/extensions/github.copilot-chat-0.33.2/dist/extension.js:5715:15119)

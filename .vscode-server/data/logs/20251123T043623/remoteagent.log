@@ -1,0 +1,41 @@
+2025-11-23 04:36:23.969 [info] 
+
+
+
+
+2025-11-23 04:36:23.978 [info] Extension host agent started.
+2025-11-23 04:36:24.048 [info] Started initializing default profile extensions in extensions installation folder. file:///home/opc/.vscode-server/extensions
+2025-11-23 04:36:24.059 [info] Completed initializing default profile extensions in extensions installation folder. file:///home/opc/.vscode-server/extensions
+2025-11-23 04:36:24.141 [info] [<unknown>][498b59dc][ExtensionHostConnection] New connection established.
+2025-11-23 04:36:24.182 [info] [<unknown>][baec9408][ManagementConnection] New connection established.
+2025-11-23 04:36:24.224 [info] [<unknown>][498b59dc][ExtensionHostConnection] <71851> Launched Extension Host Process.
+2025-11-23 04:36:25.733 [info] Getting Manifest... github.copilot
+2025-11-23 04:36:25.735 [info] Getting Manifest... github.copilot-chat
+2025-11-23 04:36:26.763 [info] Installing extension: github.copilot-chat {"installPreReleaseVersion":false,"donotIncludePackAndDependencies":true,"donotVerifySignature":false,"context":{"clientTargetPlatform":"darwin-arm64"},"isApplicationScoped":false,"profileLocation":{"$mid":1,"fsPath":"/home/opc/.vscode-server/extensions/extensions.json","external":"file:///home/opc/.vscode-server/extensions/extensions.json","path":"/home/opc/.vscode-server/extensions/extensions.json","scheme":"file"},"productVersion":{"version":"1.106.0","date":"2025-11-11T16:02:25.943Z"}}
+2025-11-23 04:36:26.764 [info] Installing the extension without checking dependencies and pack github.copilot-chat
+2025-11-23 04:36:26.772 [info] Installing extension: github.copilot {"installPreReleaseVersion":false,"donotIncludePackAndDependencies":true,"donotVerifySignature":false,"context":{"clientTargetPlatform":"darwin-arm64"},"isApplicationScoped":false,"profileLocation":{"$mid":1,"fsPath":"/home/opc/.vscode-server/extensions/extensions.json","external":"file:///home/opc/.vscode-server/extensions/extensions.json","path":"/home/opc/.vscode-server/extensions/extensions.json","scheme":"file"},"productVersion":{"version":"1.106.0","date":"2025-11-11T16:02:25.943Z"}}
+2025-11-23 04:36:26.772 [info] Installing the extension without checking dependencies and pack github.copilot
+2025-11-23 04:36:28.716 [info] Extension signature verification result for github.copilot-chat: Success. Internal Code: 0. Executed: true. Duration: 1457ms.
+2025-11-23 04:36:28.837 [info] Extension signature verification result for github.copilot: Success. Internal Code: 0. Executed: true. Duration: 1542ms.
+2025-11-23 04:36:29.231 [info] Extracted extension to file:///home/opc/.vscode-server/extensions/github.copilot-chat-0.33.2: github.copilot-chat
+2025-11-23 04:36:29.250 [info] Renamed to /home/opc/.vscode-server/extensions/github.copilot-chat-0.33.2
+2025-11-23 04:36:29.277 [info] Extension installed successfully: github.copilot-chat file:///home/opc/.vscode-server/extensions/extensions.json
+2025-11-23 04:36:29.468 [info] Extracted extension to file:///home/opc/.vscode-server/extensions/github.copilot-1.388.0: github.copilot
+2025-11-23 04:36:29.477 [info] Renamed to /home/opc/.vscode-server/extensions/github.copilot-1.388.0
+2025-11-23 04:36:29.494 [info] Extension installed successfully: github.copilot file:///home/opc/.vscode-server/extensions/extensions.json
+2025-11-23 04:36:38.439 [info] [<unknown>][406d2024][ExtensionHostConnection] New connection established.
+2025-11-23 04:36:38.444 [info] [<unknown>][406d2024][ExtensionHostConnection] <71929> Launched Extension Host Process.
+2025-11-23 04:36:38.445 [info] [<unknown>][e2e0fe05][ManagementConnection] New connection established.
+2025-11-23 04:37:11.667 [info] [<unknown>][e2e0fe05][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+2025-11-23 04:37:11.711 [info] [<unknown>][406d2024][ExtensionHostConnection] <71929> Extension Host Process exited with code: 0, signal: null.
+2025-11-23 04:37:11.711 [info] Cancelling previous shutdown timeout
+2025-11-23 04:37:12.528 [info] [<unknown>][019eba90][ManagementConnection] New connection established.
+2025-11-23 04:37:12.529 [info] [<unknown>][5054f379][ExtensionHostConnection] New connection established.
+2025-11-23 04:37:12.534 [info] [<unknown>][5054f379][ExtensionHostConnection] <71977> Launched Extension Host Process.
+2025-11-23 04:37:49.151 [info] [<unknown>][019eba90][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+2025-11-23 04:37:49.200 [info] [<unknown>][5054f379][ExtensionHostConnection] <71977> Extension Host Process exited with code: 0, signal: null.
+2025-11-23 04:37:50.089 [info] [<unknown>][bbf0704e][ManagementConnection] New connection established.
+2025-11-23 04:37:50.095 [info] [<unknown>][b5320c90][ExtensionHostConnection] New connection established.
+2025-11-23 04:37:50.101 [info] [<unknown>][b5320c90][ExtensionHostConnection] <72020> Launched Extension Host Process.
+2025-11-23 04:39:11.626 [info] [<unknown>][bbf0704e][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+2025-11-23 04:39:11.672 [info] [<unknown>][b5320c90][ExtensionHostConnection] <72020> Extension Host Process exited with code: 0, signal: null.

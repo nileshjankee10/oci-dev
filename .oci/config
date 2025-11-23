@@ -1,0 +1,6 @@
+[DEFAULT]
+user=ocid1.user.oc1..aaaaaaaa3r5zko3dj4dt7ihztzxndym3no4p7m3xygftr5lfqp77b3s6ilva
+fingerprint=65:93:ff:f8:98:57:28:46:1f:c4:e1:da:45:b0:4a:68
+tenancy=ocid1.tenancy.oc1..aaaaaaaaz4cfnid4emedhohgzrmegjgcweycfsvfosskkt4qohwbddqpjwmq
+region=eu-frankfurt-1
+key_file=/home/opc/.oci/oci_api_key.pem

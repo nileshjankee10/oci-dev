@@ -1,0 +1,25 @@
+2025-11-23 04:37:51.298 [info] Extension host with pid 72020 started
+2025-11-23 04:37:51.348 [info] Lock '/home/opc/.vscode-server/data/User/workspaceStorage/4ee91995d89e3af19cef439b573e628a/vscode.lock': Lock acquired.
+2025-11-23 04:37:51.520 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2025-11-23 04:37:51.521 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: false, activationEvent: '*'
+2025-11-23 04:37:51.651 [info] ExtensionService#_doActivateExtension vscode.github, startup: false, activationEvent: '*'
+2025-11-23 04:37:51.809 [info] Eager extensions activated
+2025-11-23 04:37:51.811 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2025-11-23 04:37:51.812 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2025-11-23 04:37:52.823 [info] ExtensionService#_doActivateExtension vscode.git, startup: false, activationEvent: 'api', root cause: vscode.github
+2025-11-23 04:37:53.000 [info] ExtensionService#_doActivateExtension GitHub.copilot, startup: false, activationEvent: 'onStartupFinished'
+2025-11-23 04:37:53.000 [info] ExtensionService#_doActivateExtension GitHub.copilot-chat, startup: false, activationEvent: 'onStartupFinished'
+2025-11-23 04:37:58.123 [error] Error: chatParticipant must be declared in package.json: claude-code
+    at XKt.$registerAgent (vscode-file://vscode-app/Applications/Visual%20Studio%20Code.app/Contents/Resources/app/out/vs/workbench/workbench.desktop.main.js:511:6057)
+2025-11-23 04:37:59.464 [error] Error: GitHubLoginFailed
+    at MG._authShowWarnings (/home/opc/.vscode-server/extensions/github.copilot-chat-0.33.2/dist/extension.js:4043:32474)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at MG.getCopilotToken (/home/opc/.vscode-server/extensions/github.copilot-chat-0.33.2/dist/extension.js:4043:30347)
+    at NV.getCopilotToken (/home/opc/.vscode-server/extensions/github.copilot-chat-0.33.2/dist/extension.js:963:26597)
+    at B_._fetchModels (/home/opc/.vscode-server/extensions/github.copilot-chat-0.33.2/dist/extension.js:5715:4808)
+    at B_.getAllChatModels (/home/opc/.vscode-server/extensions/github.copilot-chat-0.33.2/dist/extension.js:5715:2686)
+    at xN.getAllChatEndpoints (/home/opc/.vscode-server/extensions/github.copilot-chat-0.33.2/dist/extension.js:5715:15119)
+2025-11-23 04:38:08.890 [info] ExtensionService#_doActivateExtension vscode.terminal-suggest, startup: false, activationEvent: 'onTerminalShellIntegration:*'
+2025-11-23 04:39:11.627 [info] Extension host terminating: received terminate message from renderer
+2025-11-23 04:39:11.628 [info] Lock '/home/opc/.vscode-server/data/User/workspaceStorage/4ee91995d89e3af19cef439b573e628a/vscode.lock': Marking the lockfile as scheduled to be released in 6000 ms.
+2025-11-23 04:39:11.641 [info] Extension host with pid 72020 exiting with code 0

@@ -1,0 +1,58 @@
+2025-11-23 04:37:13.375 [info] Extension host with pid 71977 started
+2025-11-23 04:37:13.614 [info] ExtensionService#_doActivateExtension GitHub.copilot-chat, startup: false, activationEvent: 'onChatSession:copilotcli'
+2025-11-23 04:37:14.118 [error] PendingMigrationError: navigator is now a global in nodejs, please see https://aka.ms/vscode-extensions/navigator for additional info on this error.
+    at get (file:///home/opc/.vscode-server/cli/servers/Stable-ac4cbdf48759c7d8c3eb91ffe6bb04316e263c57/server/out/vs/workbench/api/node/extensionHostProcess.js:402:6611)
+    at /home/opc/.vscode-server/extensions/github.copilot-chat-0.33.2/dist/extension.js:102:48546
+    at /home/opc/.vscode-server/extensions/github.copilot-chat-0.33.2/dist/extension.js:1:262
+    at /home/opc/.vscode-server/extensions/github.copilot-chat-0.33.2/dist/extension.js:102:50939
+    at /home/opc/.vscode-server/extensions/github.copilot-chat-0.33.2/dist/extension.js:1:262
+    at /home/opc/.vscode-server/extensions/github.copilot-chat-0.33.2/dist/extension.js:102:52010
+    at /home/opc/.vscode-server/extensions/github.copilot-chat-0.33.2/dist/extension.js:1:262
+    at /home/opc/.vscode-server/extensions/github.copilot-chat-0.33.2/dist/extension.js:102:54196
+    at /home/opc/.vscode-server/extensions/github.copilot-chat-0.33.2/dist/extension.js:1:262
+    at /home/opc/.vscode-server/extensions/github.copilot-chat-0.33.2/dist/extension.js:111:2598
+    at /home/opc/.vscode-server/extensions/github.copilot-chat-0.33.2/dist/extension.js:1:262
+    at /home/opc/.vscode-server/extensions/github.copilot-chat-0.33.2/dist/extension.js:112:2671
+    at /home/opc/.vscode-server/extensions/github.copilot-chat-0.33.2/dist/extension.js:1:262
+    at /home/opc/.vscode-server/extensions/github.copilot-chat-0.33.2/dist/extension.js:112:9346
+    at /home/opc/.vscode-server/extensions/github.copilot-chat-0.33.2/dist/extension.js:1:262
+    at /home/opc/.vscode-server/extensions/github.copilot-chat-0.33.2/dist/extension.js:114:21444
+    at /home/opc/.vscode-server/extensions/github.copilot-chat-0.33.2/dist/extension.js:1:262
+    at /home/opc/.vscode-server/extensions/github.copilot-chat-0.33.2/dist/extension.js:114:25511
+    at /home/opc/.vscode-server/extensions/github.copilot-chat-0.33.2/dist/extension.js:1:262
+    at /home/opc/.vscode-server/extensions/github.copilot-chat-0.33.2/dist/extension.js:114:27010
+    at /home/opc/.vscode-server/extensions/github.copilot-chat-0.33.2/dist/extension.js:1:262
+    at Object.<anonymous> (/home/opc/.vscode-server/extensions/github.copilot-chat-0.33.2/dist/extension.js:1914:22058)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function.<anonymous> (node:internal/modules/cjs/loader:1263:12)
+    at e._load (file:///home/opc/.vscode-server/cli/servers/Stable-ac4cbdf48759c7d8c3eb91ffe6bb04316e263c57/server/out/vs/workbench/api/node/extensionHostProcess.js:402:5984)
+    at t._load (file:///home/opc/.vscode-server/cli/servers/Stable-ac4cbdf48759c7d8c3eb91ffe6bb04316e263c57/server/out/vs/workbench/api/node/extensionHostProcess.js:220:22582)
+    at s._load (file:///home/opc/.vscode-server/cli/servers/Stable-ac4cbdf48759c7d8c3eb91ffe6bb04316e263c57/server/out/vs/workbench/api/node/extensionHostProcess.js:212:24094)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at require (node:internal/modules/helpers:147:16)
+    at EX.Cb (file:///home/opc/.vscode-server/cli/servers/Stable-ac4cbdf48759c7d8c3eb91ffe6bb04316e263c57/server/out/vs/workbench/api/node/extensionHostProcess.js:251:1253)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-11-23 04:37:14.732 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2025-11-23 04:37:14.818 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2025-11-23 04:37:14.819 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2025-11-23 04:37:15.003 [info] Eager extensions activated
+2025-11-23 04:37:15.003 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2025-11-23 04:37:15.003 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2025-11-23 04:37:15.003 [info] ExtensionService#_doActivateExtension GitHub.copilot, startup: false, activationEvent: 'onStartupFinished'
+2025-11-23 04:37:18.074 [error] Error: chatParticipant must be declared in package.json: claude-code
+    at XKt.$registerAgent (vscode-file://vscode-app/Applications/Visual%20Studio%20Code.app/Contents/Resources/app/out/vs/workbench/workbench.desktop.main.js:511:6057)
+2025-11-23 04:37:19.459 [error] Error: GitHubLoginFailed
+    at MG._authShowWarnings (/home/opc/.vscode-server/extensions/github.copilot-chat-0.33.2/dist/extension.js:4043:32474)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at MG.getCopilotToken (/home/opc/.vscode-server/extensions/github.copilot-chat-0.33.2/dist/extension.js:4043:30347)
+    at NV.getCopilotToken (/home/opc/.vscode-server/extensions/github.copilot-chat-0.33.2/dist/extension.js:963:26597)
+    at B_._fetchModels (/home/opc/.vscode-server/extensions/github.copilot-chat-0.33.2/dist/extension.js:5715:4808)
+    at B_.getAllChatModels (/home/opc/.vscode-server/extensions/github.copilot-chat-0.33.2/dist/extension.js:5715:2686)
+    at xN.getAllChatEndpoints (/home/opc/.vscode-server/extensions/github.copilot-chat-0.33.2/dist/extension.js:5715:15119)
+2025-11-23 04:37:22.405 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2025-11-23 04:37:49.152 [info] Extension host terminating: received terminate message from renderer
+2025-11-23 04:37:49.165 [info] Extension host with pid 71977 exiting with code 0
