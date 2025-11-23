@@ -1,0 +1,5 @@
+.vscode-server/
+.antigravity-server/
+.cache/
+__pycache__/
+*.pyc

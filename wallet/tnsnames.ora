@@ -1,0 +1,12 @@
+demo2o25_high = (description= (retry_count=20)(retry_delay=3)(address=(protocol=tcps)(port=1522)(host=adb.af-johannesburg-1.oraclecloud.com))(connect_data=(service_name=gd8f43e419a0d0f_demo2o25_high.adb.oraclecloud.com))(security=(ssl_server_dn_match=yes)))
+
+demo2o25_low = (description= (retry_count=20)(retry_delay=3)(address=(protocol=tcps)(port=1522)(host=adb.af-johannesburg-1.oraclecloud.com))(connect_data=(service_name=gd8f43e419a0d0f_demo2o25_low.adb.oraclecloud.com))(security=(ssl_server_dn_match=yes)))
+
+demo2o25_medium = (description= (retry_count=20)(retry_delay=3)(address=(protocol=tcps)(port=1522)(host=adb.af-johannesburg-1.oraclecloud.com))(connect_data=(service_name=gd8f43e419a0d0f_demo2o25_medium.adb.oraclecloud.com))(security=(ssl_server_dn_match=yes)))
+
+demo2o25_tp = (description= (retry_count=20)(retry_delay=3)(address=(protocol=tcps)(port=1522)(host=adb.af-johannesburg-1.oraclecloud.com))(connect_data=(service_name=gd8f43e419a0d0f_demo2o25_tp.adb.oraclecloud.com))(security=(ssl_server_dn_match=yes)))
+
+demo2o25_tpurgent = (description= (retry_count=20)(retry_delay=3)(address=(protocol=tcps)(port=1522)(host=adb.af-johannesburg-1.oraclecloud.com))(connect_data=(service_name=gd8f43e419a0d0f_demo2o25_tpurgent.adb.oraclecloud.com))(security=(ssl_server_dn_match=yes)))
+
+
+
